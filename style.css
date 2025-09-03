@@ -1,0 +1,100 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+
+body {
+  background-color: #034b9c;
+  color: white;
+  line-height: 2rem;
+}
+
+.img-logo {
+  width: 50px;
+  height: auto;
+}
+
+.mail-title {
+  font-weight: bold;
+  font-size: 1.5rem;
+  letter-spacing: 3px;
+}
+
+.mail-title-light {
+  font-weight: 400;
+  font-size: 1.5rem;
+  letter-spacing: 3px;
+}
+
+.container {
+  width: 90%;
+  margin: 0 auto;
+  padding: 30px 0;
+}
+
+.container-img {
+  margin-bottom: 3rem;
+}
+
+.container-form input {
+  background-color: transparent;
+  border: none;
+  border-bottom: 2px solid #3498dbae;
+  padding: 1rem;
+  margin-top: 1rem;
+  font-size: 1rem;
+  color: white;
+  width: 100%;
+  outline: none;
+}
+
+.password-container {
+  position: relative;
+}
+
+.password-toggle {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+
+.submit-form {
+  margin-top: 40px;
+  padding: 10px;
+  background-color: rgba(133, 193, 246, 0.146);
+  color: rgba(141, 175, 228, 0.5);
+  font-weight: bold;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 0.357rem;
+  width: 100%;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.submit-form:hover {
+  background-color: rgba(59, 130, 246, 0.5);
+  color: white;
+}
+
+.success-message {
+  display: none;
+  margin-top: 15px;
+  color: #00ff00;
+  font-weight: bold;
+  text-align: center;
+}
+
+@media screen and (min-width: 900px) {
+  .container {
+    width: 35%;
+    margin: 0 auto;
+    padding: 30px 0;
+  }
+}
